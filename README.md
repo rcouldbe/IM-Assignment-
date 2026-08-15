@@ -5,16 +5,17 @@
 ### 1. Write the net reaction of glycolysis and calculate the ATP yield.
 
 **Net Reaction of Glycolysis (Embden-Meyerhof-Parnas Pathway):**
-IM-Assignment-\text{Glucose} + 2\text{NAD}^+ + 2\text{ADP} + 2\text{P}_i \longrightarrow 2\text{Pyruvate} + 2\text{NADH} + 2\text{H}^+ + 2\text{ATP} + 2\text{H}_2\text{O}IM-Assignment-
+
+Glucose + 2 NAD? + 2 ADP + 2 P? --? 2 Pyruvate + 2 NADH + 2 H? + 2 ATP + 2 H2O
 
 **ATP Yield Accounting:**
 * **Energy Investment Phase:**
-  * Glucose -> Glucose-6-Phosphate: -1 ATP
-  * Fructose-6-Phosphate -> Fructose-1,6-Bisphosphate: -1 ATP
+  * Glucose --? Glucose-6-Phosphate: -1 ATP
+  * Fructose-6-Phosphate --? Fructose-1,6-Bisphosphate: -1 ATP
   * Subtotal: -2 ATP
 * **Energy Payoff Phase:**
-  * 2 x (1,3-BPG -> 3-PG): +2 ATP
-  * 2 x (PEP -> Pyruvate): +2 ATP
+  * 2 × (1,3-BPG --? 3-PG): +2 ATP
+  * 2 × (PEP --? Pyruvate): +2 ATP
   * Subtotal: +4 ATP
 
 **Net Direct ATP Yield** = +4 ATP - 2 ATP = **+2 ATP**
@@ -43,20 +44,20 @@ IM-Assignment-\text{Glucose} + 2\text{NAD}^+ + 2\text{ADP} + 2\text{P}_i \longri
 
 1. **Glycolysis (Cytosol):**
    * Direct Substrate-Level Phosphorylation: +2 ATP
-   * Reducing Power: 2 NADH x 2.5 = **+5 ATP**
+   * Reducing Power: 2 NADH × 2.5 = **+5 ATP**
 
 2. **Pyruvate Dehydrogenase Complex (Mitochondrial Matrix):**
-   * 2 Pyruvate -> 2 Acetyl-CoA + 2 CO2
-   * Reducing Power: 2 NADH x 2.5 = **+5 ATP**
+   * 2 Pyruvate --? 2 Acetyl-CoA + 2 CO2
+   * Reducing Power: 2 NADH × 2.5 = **+5 ATP**
 
 3. **TCA Cycle (Mitochondrial Matrix - 2 turns):**
    * Direct Substrate-Level Phosphorylation (2 GTP / ATP): +2 ATP
-   * Reducing Power (6 NADH): 6 x 2.5 = **+15 ATP**
-   * Reducing Power (2 FADH2): 2 x 1.5 = **+3 ATP**
+   * Reducing Power (6 NADH): 6 × 2.5 = **+15 ATP**
+   * Reducing Power (2 FADH2): 2 × 1.5 = **+3 ATP**
 
 #### Summary:
 * Direct ATP/GTP = 2 + 2 = **4 ATP**
-* ATP from NADH = 10 x 2.5 = **25 ATP**
-* ATP from FADH2 = 2 x 1.5 = **3 ATP**
+* ATP from NADH = 10 × 2.5 = **25 ATP**
+* ATP from FADH2 = 2 × 1.5 = **3 ATP**
 
 **Total Net ATP Yield = 4 + 25 + 3 = 32 ATP**
